@@ -11,5 +11,8 @@ fn main() {
 
     let def = font_variable::set_axes(400, 100);
     assert(def.ok && def.norm_wght == 0 && def.norm_wdth == 0);
+    assert(font_variable::variable_diagnostic(0) == "ok");
+    assert(font_variable::variable_diagnostic(1) == "axis_value_out_of_range");
+    assert(font_variable::variable_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
