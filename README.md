@@ -1,6 +1,6 @@
 # k-font-variable
 
-K1291 · 可变字体轴 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1291 · 可变字体轴 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 可变字体设计轴（wght/wdth）归一化插值器，按 fvar 轴上下界将字重与字宽映射到 [-1000, 1000] 归一化坐标。
 
@@ -11,7 +11,7 @@ K1291 · 可变字体轴 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_variable;`：
 
 ```sh
-k add kense-labs/k-font-variable --version "^0.1.0"
+k add kense-labs/k-font-variable --version "^0.1.1"
 k lock
 k audit
 ```
