@@ -1,4 +1,4 @@
-namespace core;
+namespace font_variable_core;
 
 fn normalize_axis(v: i64, def_v: i64, min_v: i64, max_v: i64) -> i64 {
     if v == def_v { return 0; }

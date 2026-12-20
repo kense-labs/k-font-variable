@@ -1,7 +1,7 @@
 namespace font_variable;
 
 import std;
-import .internal.core;
+import .internal.font_variable_core;
 
 struct AxisCoords {
     ok:        bool = false,
@@ -21,7 +21,7 @@ fn set_axes(wght: i64, wdth: i64) -> AxisCoords {
     if wght < 100 || wght > 900 || wdth < 50 || wdth > 200 {
         return AxisCoords { ok: false, rc: 1, .. };
     }
-    let nw = core::normalize_axis(wght, 400, 100, 900);
-    let nd = core::normalize_axis(wdth, 100, 50, 200);
+    let nw = font_variable_core::normalize_axis(wght, 400, 100, 900);
+    let nd = font_variable_core::normalize_axis(wdth, 100, 50, 200);
     return AxisCoords { ok: true, rc: 0, norm_wght: nw, norm_wdth: nd };
 }
