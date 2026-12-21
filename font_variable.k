@@ -10,14 +10,14 @@ struct AxisCoords {
     norm_wdth: i64  = 0,
 }
 
-fn variable_diagnostic(rc: i64) -> const u8[:] {
+inline fn variable_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "axis_value_out_of_range"; }
     return "unknown_error";
 }
 
 // wght: [100, 400, 900], wdth: [50, 100, 200]
-fn set_axes(wght: i64, wdth: i64) -> AxisCoords {
+inline fn set_axes(wght: i64, wdth: i64) -> AxisCoords {
     if wght < 100 || wght > 900 || wdth < 50 || wdth > 200 {
         return AxisCoords { ok: false, rc: 1, .. };
     }
